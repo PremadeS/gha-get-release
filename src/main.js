@@ -1,5 +1,6 @@
-const run = require("./get-release");
+import run from "./get-release.js";
+import { fileURLToPath } from "url";
 
-if (require.main === module) {
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
   run();
 }
